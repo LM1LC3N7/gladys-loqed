@@ -152,3 +152,5 @@ locking and the reads that confirm it still go.
 - One bridge (one lock) per installation of the integration.
 - No Bluetooth, no LOQED cloud.
 - The settings of the lock (party mode, guest access) are not read.
+
+LOQED and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by LOQED.

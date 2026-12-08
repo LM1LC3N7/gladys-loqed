@@ -58,3 +58,5 @@ Full CI locally on this VM: `gi ci`. See `CLAUDE.md` for the project rules and
 ## License
 
 Apache-2.0 (see `LICENSE`). Third-party notices: `THIRD_PARTY_NOTICES.md`.
+
+LOQED and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by LOQED.

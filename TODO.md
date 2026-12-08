@@ -136,3 +136,4 @@ Handoff document: what is done, what was decided, what comes next.
   status "trying again".
 - **Clocks**: decisions on the monotonic clock; the wall clock only for /data,
   the command time (the protocol needs it) and the webhook time checks.
+- 2026-12-08 — Logo: not found; https://loqed.com now redirects to https://www.shelly.com/pages/shelly-loqed-smart-locks (Shelly Europe Ltd site, Shelly logo only, no LOQED logo or kit); holder of the LOQED mark not stated there: "their respective owner" (to fill in if a source appears).

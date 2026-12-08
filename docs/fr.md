@@ -158,3 +158,5 @@ seuls le verrouillage et les lectures qui le confirment passent quand même.
 - Un seul pont (une serrure) par installation de l'intégration.
 - Pas de Bluetooth, pas de cloud LOQED.
 - Les réglages de la serrure (mode fête, accès invité) ne sont pas lus.
+
+LOQED et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec LOQED ni approuvée par LOQED.
